@@ -1,3 +1,13 @@
+# Bugs Reported !
+
+This fork has been opened because of a handful of bugs that have been reported. One is likely unfixable, one probably is - but I have no coding knowledge whatsoever in how to possibly do that.
+
+- Music loops currently do not function as expected. See 'Next Stop, Turnabout' in the player - music loops startup times are just ignored, and the track always loops from the beginning.
+- Importing a case downloaded from https://github.com/falko17/aaoffline's exporting tool breaks bottom screen 'point to an area' functionality.
+
+Please see below for the remainder of TheMystery28's README.md.
+-----
+
 # ⚠️ Project Status: Archived
 
 This project is no longer actively maintained. It is fully functional as of August 8, 2026, and should remain stable unless breaking changes are made to aaonline.fr (which is unlikely). Feel free to fork it if you wish to continue development.
