@@ -2,7 +2,7 @@
 
 This fork has been opened because of a handful of bugs that have been reported. One is likely unfixable, one probably is - but I have no coding knowledge whatsoever in how to possibly do that.
 
-- Music loops currently do not function as expected. See 'Next Stop, Turnabout' in the player - music loops startup times are just ignored, and the track always loops from the beginning.
+- Music loops currently do not function as expected. See here. https://github.com/Furygun81/aao-offline-player/issues/1
 - Importing a case downloaded from https://github.com/falko17/aaoffline's exporting tool breaks bottom screen 'point to an area' functionality.
 
 Please see below for the remainder of TheMystery28's README.md.
